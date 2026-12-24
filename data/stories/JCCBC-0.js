@@ -7,7 +7,7 @@ window.SPG_STORIES["JCCBC-0"] = {
     "斐可悉": { "id": 999, "name": "", "defaultAvatar": "", "color": "#CFCFCF", "side": "left", "order": 0 }
   },
   "dialogue": [
-    { "speaker": "旁观者", "text": "（以下内容截取自您的小红书消息。）" },
+    { "speaker": "旁观者", "text": "（以下内容截取自斐可悉与您的通讯信息。）" },
     { "speaker": "斐可悉", "text": "我已经更新了一点新的内容……您可以过目。" },
     { "speaker": "斐可悉", "text": "https://wenwenwen477.github.io/feikexi/" },
     { "speaker": "您", "text": "qwq我才上线！！我将即刻查看！[哇R]" },
